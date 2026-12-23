@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>Password Elements · Open Graph</name>
+        <description>Vista previa al compartir. La actualización la instala PassWord STA.</description>
+        <element>pwopengraph</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <client>site</client>
+        <version>0.1.1</version>
+        <infourl title="Password Elements">https://github.com/passwordsta/password-elements-avisos</infourl>
+        <tags><tag>stable</tag></tags>
+        <targetplatform name="joomla" version="(5\.4|6\.)" />
+        <php_minimum>8.1</php_minimum>
+    </update>
+</updates>
