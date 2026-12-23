@@ -7,7 +7,7 @@
         <type>plugin</type>
         <folder>system</folder>
         <client>site</client>
-        <version>0.1.2</version>
+        <version>0.1.1</version>
         <infourl title="Password Elements">https://github.com/passwordsta/password-elements-avisos</infourl>
         <tags><tag>stable</tag></tags>
         <targetplatform name="joomla" version="(5\.4|6\.)" />
